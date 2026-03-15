@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchvision
+torchaudio
+torch-geometric
+transformers
+ultralytics       # For YOLOv8
+paddleocr         # For OCR
+paddlepaddle      # Backend for PaddleOCR
+opencv-python-headless
+spacy
+langchain
+openai            # Or anthropic / vllm if using open source

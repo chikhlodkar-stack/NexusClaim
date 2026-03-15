@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+data/*
+!data/.keep
+models/
+.venv
